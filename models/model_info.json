@@ -1,0 +1,75 @@
+{
+  "name": "MobileNetV2 ajusté sur BloodMNIST",
+  "version": "3.0",
+  "framework": "TensorFlow 2.21.0 / Keras 3.15.1",
+  "architecture": "MobileNetV2 (ImageNet) + GlobalAveragePooling + Dropout 0,3 + Dense 8 softmax",
+  "classes": [
+    "Basophile",
+    "Éosinophile",
+    "Érythroblaste",
+    "Granulocyte immature",
+    "Lymphocyte",
+    "Monocyte",
+    "Neutrophile",
+    "Plaquette"
+  ],
+  "input_size": [
+    96,
+    96,
+    3
+  ],
+  "preprocessing": "RVB, carré central, 64x64, 96x96, pixels normalisés entre -1 et 1",
+  "dataset": "BloodMNIST 64x64 (MedMNIST v2, CC BY 4.0)",
+  "dataset_sizes": {
+    "train": 11959,
+    "val": 1712,
+    "test": 3421
+  },
+  "parameters": 2268232,
+  "metrics": {
+    "test_accuracy": 0.9871382636655949,
+    "test_macro_f1": 0.9882378181716287,
+    "test_macro_auc": 0.9994660725915685,
+    "test_ece": 0.0041037971898151455
+  },
+  "baseline_metrics": {
+    "test_accuracy": 0.9611224788073662,
+    "test_macro_f1": 0.9586818874837681
+  },
+  "main_confusions": [
+    {
+      "count": 17,
+      "true": "Granulocyte immature",
+      "predicted": "Neutrophile"
+    },
+    {
+      "count": 9,
+      "true": "Neutrophile",
+      "predicted": "Granulocyte immature"
+    },
+    {
+      "count": 3,
+      "true": "Monocyte",
+      "predicted": "Lymphocyte"
+    },
+    {
+      "count": 3,
+      "true": "Monocyte",
+      "predicted": "Granulocyte immature"
+    },
+    {
+      "count": 2,
+      "true": "Érythroblaste",
+      "predicted": "Neutrophile"
+    }
+  ],
+  "low_confidence_threshold": 0.7,
+  "limitations": [
+    "Le modèle attribue toujours l'une des 8 classes, même à une image qui n'est pas une cellule sanguine.",
+    "Les images proviennent d'un seul hôpital et d'un seul protocole de coloration : un autre microscope peut dégrader les résultats.",
+    "Une image doit contenir une seule cellule, centrée. La résolution utile est de 64x64 pixels.",
+    "Les cellules proviennent de donneurs sains : le modèle ne détecte aucune maladie.",
+    "La confiance est une probabilité calculée par le modèle, pas une certitude médicale."
+  ],
+  "disclaimer": "Prédiction produite par une intelligence artificielle. Prototype pédagogique, pas un outil de diagnostic médical."
+}

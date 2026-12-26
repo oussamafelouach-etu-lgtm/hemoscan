@@ -1,0 +1,9 @@
+﻿,precision,recall,f1-score,support
+Basophile,0.9918,0.9918,0.9918,244.0
+Éosinophile,0.9984,1.0,0.9992,624.0
+Érythroblaste,1.0,0.9871,0.9935,311.0
+Granulocyte immature,0.9755,0.9637,0.9696,579.0
+Lymphocyte,0.9878,0.9959,0.9918,243.0
+Monocyte,0.9858,0.9789,0.9823,284.0
+Neutrophile,0.9704,0.985,0.9776,666.0
+Plaquette,1.0,1.0,1.0,470.0

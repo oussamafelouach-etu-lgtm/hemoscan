@@ -1,0 +1,16 @@
+# Dépendances de l'application (Python 3.11)
+fastapi==0.165.0
+uvicorn==0.46.0
+python-multipart==0.0.28
+# Sous Linux (hébergeur) : version sans GPU, plus légère
+tensorflow-cpu==2.21.0; sys_platform == "linux"
+tensorflow==2.21.0; sys_platform != "linux"
+numpy==2.4.4
+pillow==12.2.0
+streamlit==1.57.0
+# Streamlit 1.57 n'affiche plus les images avec Starlette 1.8 ou plus récent
+starlette==1.7.0
+requests==2.34.0
+altair==6.1.0
+pandas==3.0.3
+reportlab==5.0.0
