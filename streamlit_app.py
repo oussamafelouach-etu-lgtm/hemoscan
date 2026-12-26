@@ -53,5 +53,6 @@ def local_api() -> LocalApi:
 with st.spinner("Démarrage de l'application et chargement du modèle..."):
     local_api().ensure()
 
-sys.path.insert(0, str(ROOT / "interface")) if str(ROOT / "interface") not in sys.path else None
+if str(ROOT / "interface") not in sys.path:
+    sys.path.insert(0, str(ROOT / "interface"))
 runpy.run_path(str(ROOT / "interface" / "main.py"), run_name="__main__")
