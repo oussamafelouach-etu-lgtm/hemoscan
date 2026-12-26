@@ -6,7 +6,7 @@ Application qui reconnaît le type d'une cellule sanguine à partir d'une photo 
 
 **Sujet :** Projet 4, classification d'images médicales
 
-**Réalisé par :** Oussama FELOUACH, Ayoub EL HOUANI, Mbarek ETTALBI
+**Réalisé par :** Oussama FELOUACH, Ayoub EL HOUANI, M'barek ETTALEBY
 
 ## Version en ligne
 

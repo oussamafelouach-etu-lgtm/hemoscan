@@ -79,7 +79,7 @@ def home():
         st.image(str(ASSETS / "cellules.png"), caption="Les huit types de cellules reconnus (images BloodMNIST)")
     st.warning("Prototype pédagogique : cette application n'est pas un outil de diagnostic médical.",
                icon=":material/info:")
-    st.caption("Projet 4 : classification d'images médicales. Réalisé par Oussama FELOUACH, Ayoub EL HOUANI, Mbarek ETTALBI.")
+    st.caption("Projet 4 : classification d'images médicales. Réalisé par Oussama FELOUACH, Ayoub EL HOUANI, M'barek ETTALEBY.")
 
 
 @st.cache_data(max_entries=60, show_spinner=False)
